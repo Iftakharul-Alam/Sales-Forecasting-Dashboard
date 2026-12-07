@@ -1,0 +1,38 @@
+Sales Forecasting Dashboard
+
+Programming Language: Python 3.10+
+Frontend: Streamlit
+Data Processing: Pandas, NumPy
+Visualization: Plotly
+Machine Learning: Scikit-learn
+Forecasting: Time-series regression with lag and seasonal features
+
+Software features
+- Import CSV sales datasets or use built-in demonstration data.
+- Display revenue, transactions, average order value, and growth.
+- Analyze daily, weekly, and monthly sales trends.
+- Compare revenue by product and region.
+- Forecast sales for the next 7, 14, 30, 60, or 90 days.
+- Compare a machine-learning forecast against a seasonal baseline.
+- Evaluate forecast accuracy with MAE, RMSE, and WAPE.
+- Visualize historical sales and predicted future revenue.
+- Explore weekday and monthly seasonality.
+- Export forecasts and sales summaries to CSV.
+- Generate downloadable HTML analysis reports.
+- Run locally without a paid API.
+
+
+How to install and run
+Step 1: Download and extract the ZIP file.
+Step 2: Open the extracted folder in VS Code or a terminal.
+Step 3: Install dependencies:
+Bash
+python -m pip install -r requirements.txt
+
+Step 4: Launch the application:
+Bash 
+python -m streamlit run app.py
+
+Step 5: Open http://localhost:8501 in your browser.
+Step 6: Upload your sales CSV or Excel file, or use the built-in synthetic dataset.
+Step 7: Select the date and revenue columns, choose the forecasting horizon, and explore the four dashboard tabs.
